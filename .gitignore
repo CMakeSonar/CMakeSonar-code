@@ -1,0 +1,11 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local Python environments
+.env
+.venv/
+venv/
+
+# CMakeSonar reports
+*.ansi
